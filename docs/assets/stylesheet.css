@@ -1,0 +1,6 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+root > * {
+  --md-primary-fg-color:        #334E80;
+  --md-primary-fg-color--light: #FFFFFF;
+  --md-primary-fg-color--dark:  #90030C;
+}
