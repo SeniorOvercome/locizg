@@ -43,7 +43,7 @@ dependencies = [
 [project.optional-dependencies]
 analyse = [
     "ts-deepscan~=2.3.0",
-    "scanoss~=1.20.4"
+    "scanoss>=1.20.4,<1.55.0"
 ]
 
 [project.urls]
